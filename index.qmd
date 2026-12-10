@@ -27,15 +27,42 @@ Before joining CMU I was a Florence Nightingale Bicentennial Fellow and Tutor in
 
 ### Research
 
-I develop robust, efficient, and theoretically sound statistical methodology for tackling challenging life sciences problems involving data. My experience comes from neuroscience and epidemiology, where datasets are of two extreme types. In neuroscience, they are the output of cutting-edge technologies (e.g., a new microscope), where I develop methods to crack these datasets, i.e., to extract the relevant signals at scale and reasonable time, accelerating scientific discovery. At the other extreme, there are the massive routinely collected "cheap" data (e.g. epidemiological surveillance); my goal here is to develop frameworks to draw valid inferences out of these inherently corrupted, biased data, and combine them with more traditional and reliable sources.\
-\
-As also have a stand-alone interest in the emerging field of statistical optimal transport. I derive and study statistical procedures arising from the mathematical framework of optimal transport, a mathematical framework that provides us with powerful tools to e.g., measure the distance between distributions, and turn one distribution into another.
+I develop robust, efficient, and theoretically sound statistical methodology for tackling challenging life sciences problems involving data. I currently pursue two major, overlapping lines of research:
 
-\
-\
-My research is supported by NSF grant [DMS-2412895](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2412895)\
-\
-Please go to my [Google Scholar profile](https://scholar.google.com/citations?user=TJlkOdcAAAAJ&hl=en&oi=ao) for the most up-to-date list of my publicly available scholarly work.
+**Statistical optimal transport.** I develop and study statistical procedures arising from the mathematical framework of optimal transport. My work spans entropic regularization, rectified transport, parallel transport, and unbalanced transport. I also study transport-based methods for applications in genomics, including trajectory inference and prediction of perturbation effects across treatment conditions. Another interest is understanding when transport-based methods admit causal interpretations.
+
+Along with colleagues at CMU, we run a group on optimal transport where we discuss recent papers presented by their authors. [A list of talks is here](https://cmu-statistical-transport.github.io/). Contact me if you would like to join.
+
+**Neurodegeneration.** I aim to characterize aging-related neurodegeneration in humans, including Alzheimer’s disease, and understand why individuals differ in their cognitive outcomes. To this end, I seek to integrate data from major cohorts, including SEA-AD, ROSMAP, ADNI, and MSSM PsychAD, across modalities such as quantitative pathology, single-nucleus RNA sequencing, spatial transcriptomics, proteomics, and brain imaging. I am interested in learning representations of disease progression from these data and identifying markers and biological states associated with cognitive vulnerability and resilience, with particular emphasis on the role of the vasculature.
+
+My research is supported by NSF grant [DMS-2412895](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2412895).
+
+### Students {#students}
+
+I am fortunate to advise and work with amazing students in different capacities.
+
+#### Current PhD students
+
+- **Soheun Yi** (2025–present), Statistics and Data Science, CMU. Co-advised with Sivaraman Balakrishnan. Research on trajectory inference using optimal transport.
+- **Tristan Saidi** (2025–present), Statistics and Data Science, CMU. Co-advised with Larry Wasserman.
+
+#### Former undergraduate students
+
+- **Jackie Wang** (2025–2026), Statistics, CMU. Research on pseudo-time inference models for Alzheimer’s disease pathology.
+- **Chu Weng** (2025), Statistics, CMU. Research on velocity methods for genomics.
+
+#### Additional student collaboration
+
+I am currently working with the following students.
+
+- **Eric Chen**, PhD student in Statistics and Data Science, CMU.
+- **Gengyang Chen**, PhD student in Statistics and Data Science, CMU.
+- **Rebecca Farina**, PhD student in Statistics and Data Science, CMU.
+- **Tomás Gonzalez**, PhD student in Machine Learning, CMU.
+- **Oliver Hannaoui**, PhD student in Statistics and Data Science, CMU.
+- **Nicole Sorensen**, undergraduate student in Statistics, CMU.
+
+Past mentoring is listed in my [CV](cv.qmd).
 
 ### Contact information:
 

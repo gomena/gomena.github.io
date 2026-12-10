@@ -13,8 +13,8 @@ website:
     right:
     - text: "Teaching"
       href: teaching.qmd
-    - text: "Highlights"
-      href: highlights.qmd
+    - text: "Students"
+      href: index.qmd#students
     - text: "Publications"
       href: publications.qmd
     - text: "CV"

@@ -2,5 +2,5 @@
 title: "CV"
 ---
 
-Here is my [full CV](https://gomena.github.io/doc/CVGonzalo.pdf).
+Here is my [full CV](media/CVGonzalo.pdf).
 
