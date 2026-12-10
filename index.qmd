@@ -19,7 +19,7 @@ about:
       href: https://scholar.google.com/citations?user=TJlkOdcAAAAJ&hl=en&oi=ao
 ---
 
-<br> I am an Assistant Professor in the [Department of Statistics and Data Science](https://www.cmu.edu/dietrich/statistics-datascience/) at [Carnegie Mellon University](https://www.cmu.edu/).
+<br> I am an Assistant Professor in the [Department of Statistics and Data Science](https://www.cmu.edu/dietrich/statistics-datascience/) at [Carnegie Mellon University](https://www.cmu.edu/). I am also affiliated with CMU’s [Neuroscience Institute](https://www.cmu.edu/ni/).
 
 ### Brief bio sketch
 
