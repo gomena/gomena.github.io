@@ -13,7 +13,7 @@ website:
     right:
     - text: "Teaching"
       href: teaching.qmd
-    - text: "Students"
+    - text: "Group"
       href: index.qmd#students
     - text: "Publications"
       href: publications.qmd
